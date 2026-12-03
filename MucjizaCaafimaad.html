@@ -1,0 +1,345 @@
+<!DOCTYPE html><html lang="so" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qissada Mucjisada ah ee Bogsashada</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-primary: #faf8f5;
+            --bg-card: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #475569;
+            --accent-emerald: #0f5132;
+            --accent-emerald-light: #e6f4ea;
+            --accent-gold: #b45309;
+            --accent-gold-bg: #fef3c7;
+            --border-subtle: #e2e8f0;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: var(--bg-primary);
+            color: var(--text-main);
+            line-height: 1.85;
+            font-size: 1.08rem;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Reading Progress Bar */
+        .progress-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: rgba(15, 81, 50, 0.1);
+            z-index: 1000;
+        }
+
+        .progress-bar {
+            height: 100%;
+            background: linear-gradient(90deg, var(--accent-emerald), #d97706);
+            width: 0%;
+            transition: width 0.1s ease-out;
+        }
+
+        /* Hero Section */
+        header.hero {
+            background: linear-gradient(135deg, #063722 0%, #0f5132 60%, #146c43 100%);
+            color: #ffffff;
+            padding: 4.5rem 1.5rem 4rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        header.hero::after {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 24px;
+            background: var(--bg-primary);
+            border-radius: 24px 24px 0 0;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.14);
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            padding: 0.35rem 1rem;
+            border-radius: 999px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+            margin-bottom: 1.25rem;
+            color: #fde68a;
+        }
+
+        header.hero h1 {
+            font-family: 'Amiri', Georgia, serif;
+            font-size: clamp(1rem, 4vw, 2.2rem);
+            font-weight: 700;
+            line-height: 1.25;
+            max-width: 1000px;
+            margin: 0 auto 1rem; color: #ffffff;
+        }
+
+        header.hero p.subtitle {  background:#ff0000; color: black; 
+            max-width: 620px;
+            margin: 0 auto;
+            color: #d1fae5;
+            font-size: 1.50rem;
+            opacity: 0.92;
+        }
+
+        /* Main Article Container */
+        main.container {
+            max-width: 1000px;
+            margin: 0.5rem auto 1rem;
+            padding: 0 0.75rem;
+        }
+
+        article.story-card {
+            background: var(--bg-card);
+            border-radius: 20px;
+            padding: clamp(1.25rem, 3vw, 2.5rem);
+            box-shadow: 0 10px 30px -10px rgba(15, 23, 42, 0.06);
+            border: 1px solid var(--border-subtle);
+        }
+
+        section.chapter {
+            margin-bottom: 0.75rem;
+        }
+
+        section.chapter:last-child {
+            margin-bottom: 0;
+        }
+
+        .chapter-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--accent-emerald);
+            margin-bottom: 0.4rem;
+        }
+
+        h2.chapter-title {
+            font-family: 'Amiri', Georgia, serif;
+            font-size: clamp(1.45rem, 3vw, 1.85rem);
+            color: #0f172a;
+            margin-bottom: 1.15rem;
+            padding-bottom: 0.6rem;
+            border-bottom: 2px solid var(--accent-emerald-light);
+        }
+
+        p {
+            margin-bottom: 1.25rem;
+            color: var(--text-main);
+        }
+
+        p:last-child {
+            margin-bottom: 0;
+        }
+
+        em.dhikr {
+            font-style: italic;
+            font-weight: 600;
+            color: var(--accent-emerald);
+        }
+
+.wyn { font-size: 1.5rem; }
+
+        /* Highlighted Quote Callout */
+        blockquote.wisdom-box {
+            background: linear-gradient(to right, #fffbeb, #fef3c755);
+            border-left: 4px solid #d97706;
+            padding: 1.35rem 1.5rem;
+            border-radius: 0 14px 14px 0;
+            margin: 1.75rem 0;
+            font-family: 'Amiri', Georgia, serif;
+            font-size: 1.22rem;
+            color: #78350f;
+            line-height: 1.75;
+        }
+
+        blockquote.wisdom-box cite {
+            display: block;
+            margin-top: 0.65rem;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 0.85rem;
+            font-style: normal;
+            font-weight: 600;
+            color: #b45309;
+        }
+
+        /* Companion Items Pills */
+        .companions-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 0.75rem;
+            margin: 1.5rem 0;
+        }
+
+        .companion-item {
+            background: var(--accent-emerald-light);
+            color: var(--accent-emerald);
+            padding: 0.75rem 1rem;
+            border-radius: 12px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            text-align: center;
+            border: 1px solid rgba(15, 81, 50, 0.15);
+        }
+
+        /* Final Conclusion Banner */
+        .climax-box {
+            background: #f0fdf4;
+            border: 1px solid #bbf7d0;
+            border-radius: 16px;
+            padding: 1.75rem;
+            margin-top: 2rem;
+            text-align: center;
+        }
+
+        .climax-box p {
+            font-family: 'Amiri', Georgia, serif;
+            font-size: 1.35rem;
+            color: #064e3b;
+            font-weight: 700;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem 1rem 3rem;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+@media (max-width: 600px) {
+    header.hero {
+        padding: 3.5rem 1rem 3.25rem;
+    }
+    main.container {
+        padding: 0 0.4rem; 
+    }
+    article.story-card {
+        padding: 1.25rem 0.95rem; 
+        border-radius: 14px;
+    }
+    blockquote.wisdom-box {
+        padding: 1rem 1rem;
+        font-size: 1.12rem;
+    }
+}
+    </style>
+</head>
+<body>
+
+    <div class="progress-container">
+        <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <header class="hero">
+         <a href="https://www.facebook.com/reel/1021239653718854" target="_blank">Tarjumad Af Soomaali ah &bull; Qissada Sh. C/Xaliim C/Muncim<h1>waa dhacdo mucjiza ah, quusta dhakhaatiir fara badan & Naxariista aan xadka lahayne Rabbul Caalamiin:</h1></a>
+        <p class="subtitle">waxay ka dhacday Jiddah, sanadkii 1418H oo ah miilaadiya sanadkii 1998 bishii 1aad ilaa 3aad.</p> 
+    </header>
+
+    <main class="container">
+        <article class="story-card">
+
+            <section class="chapter"><a href="https://www.facebook.com/reel/1021239653718854" target="_blank"><b class="wyn">Haddaad Carabi fahmayso halkan ka daawo Qisada Sh. C/Xaliim C/Muncim</b></a>
+                <p>Sanadkii 1418 Hijriga aniga oo jooga magaalada Jiddah ayaa waxaa igu dhacay Xanuun halis ah oo naf-gooye ah. Waxaan tegay qaar ka mid ah isbitaallada ugu waaweyn Jiddah. Dhammaantood waxay isku raaceen in Beerku si buuxda u burburay, oo aan laga rajayn karin bogsiimo iyo caafimaad midna, wax dawo ahna uusan lahayn.</p>
+                <p>Waxaan tegay dhammaan isbitaallada ku takhasusay xanuunkan ee ku yaalla Jiddah. Isbitaalkii ugu dambeeyay ee aan tegay, dhaqtarkii wuxuu ahaa la-taliye ku takhasusay Beerka. Wuxuu igu yiri isla hadalkaas:</p>
+                <blockquote class="wisdom-box">
+                    &ldquo;Ha is dhibin; Beerkaagu wuu dhammaaday. Wax fursad ahna kuuma harin hal bil mooyee, 1 bil oo keliya kadibna waad dhimanaysaa. <em>Innaa lillaahi wa innaa ilayhi raajicuun</em>. Sidaas darteed, haddii aad dardaaran leedahay qor. Haddii deynu jirto iska bixi. Haddii aad doonayso inaad dalkaaga ku dhimato ama lagugu aaso, hadda ka billow inaad u diyaargarowdo.&rdquo;
+                    <cite>&mdash; La-taliyaha Dhaqtarka, Jiddah</cite>
+                </blockquote>
+                <p><em class="dhikr">Subxaanallaah.</em> sidaas ayuu u hadlay. Dhammaan waxay isku raaceen in xubintaasi burburtay, daawona aanay lahayn, arrintiina halkaas ayay ku dhammaatay.</p>
+                <p>Arrintani waxay dhacday bishii Ramadaan, anigoo salaadda dadka dujinayey. Waxaa iga muuqdey daalka iyo xanuunka. Xanuunkuna wuxuu ku dhacay xubin xasaasi ah, xubin ay saaran tahay hawl weyn oo jirka u muhiim ah, waana <strong>beerka</strong>. Beerka ayaa i xanuunsanaa, qallayl (cirrhosis) baa ku dhacay. Waxaa ku dhacay cillad iyo burbur, wuxuuna noqday mid aan shaqadiisii si buuxda u gudan karin, taasna jirkayga ayay ka muuqatay.</p>
+            </section>
+
+            <section class="chapter">
+                <h2 class="chapter-title">Dardaarankii Aabbahay & u diyaargarowgeygii Sahayda Aakhiro:</h2>
+                <p>Markii uu dhaqtarku warkaas ii sheegay ayaan guriga ku noqday. Waxaa ila socdey walaal qaali ah oo isna dhaqtar ka ahaa Isbitaalka Boqor Fahad, kaasoo igu wehelinayay isbitaalladan & safarkan. Aabbahay, Allaha u naxariistee wuxuu iigu yimid booqasho, isaga & hooyadey Allaha u wada naxariistee. Markaas ayaan go'aansaday inaan aabbahay u sheego arrintan; horena uma uusan ogeyn.</p>
+                <p><em>(Su'aal: Xanuunkani muddo dheer ma ku hayey mise si lama filaan ah ayuu kuugu yimid?)</em> Maya, muddo dheer buu i hayey, laakiin waan iska daweynayey, Ilaahay SWT weli caafimaad ma idmin. <em class="dhikr">Subxaanallaah.</em> Gebagebadiina waxaan gaaray heerkan.</p>
+                <p>Waannu fariisannay. si deggan ayaan ku iri: &ldquo;Aabbo, Ilaahay SWT wuxuu doonay inuu i imtixaano oo i tijaabiyo, adigana ku imtixaamo oo ku tijaabiyo. Dhaqtarku wuxuu igu yiri 1 bil baa nolosha kaaga hartay oo waad dhimanaysaa.&rdquo; Anigu aabbahay baan uga baqayey hadalkan. <em class="dhikr">Subxaanallaah.</em> Haddaba maxaa uu aabbahay igu yiri?</p>
+                <blockquote class="wisdom-box">
+                    &ldquo;Alxamdulillaah. Adigu dadka kale waad ka roon tahay. Qof kale subaxdii buu baxaa isagoo risqiga Ilaahay raadinaya, kadibna gaari baa jiira, gurigiisana kuma laabto ee qabriga ayuu aadaa. Sidaas darteed, Alxamdulillaah oo hal bil ayaa kuu horraysa, waa wakhti kuu qoran, ee i tus waxaad aakhiro u horreysiin doonto. Safarku waa dheer yahay wuxuuna u baahan yahay sahay. Bishaan fariiso.&rdquo;
+                    <cite>&mdash; Hadalkii Aabbahay (Allaha u naxariistee)</cite>
+                </blockquote>
+                <p><em class="dhikr">Allaahu Akbar.</em> Markaas ayaan dardaarankaygii qoray, aabbahayna waan u dhiibay. Xaaskaygii & carruurtaydii waan u sheegay. Qol gaar ah ayaa la ii diyaariyay, shaqadii waan ka tegay, waxaana noqday qof sugaya Geeri. Baaritaannada shaybaarka, raajooyinka & muunadaha (Biopsies) ay qaadeen waxay ku caddeeyeen in beerku uu si rasmi ah u dhammaaday, xitaa beeris (liver transplant) aanay suurtagal ahayn; maxaa yeelay buro (tumor) ayaa beerka ku dhacday, burodiina way fidday.</p>
+            </section>
+
+            <section class="chapter">
+                <p>Qol baan fariistay. hammigaygu ma ahayn in Ilaahay ii dambi dhaafo mooyee wax kale. Waxaan fariistay iyadoo ay hortayda yaallaan wehelkayga & saaxiibbadayda keliya:</p>
+                <div class="companions-grid">
+                    <div class="companion-item">Qur'aanka Kariimka</div>
+                    <div class="companion-item">Biyo Zamzam</div>
+                    <div class="companion-item">Malab Saafi ah</div>
+                    <div class="companion-item">& Xabbatu-Sawda.</div>
+                </div>
+                <p>Dhaqaatiirtuna waxay iga mamnuuceen dhammaan cuntooyinka, waxaan cabbayey Biyo, waxaanan cunayay <em>saliiq</em> milix la'aan ah (Bariis cad oo biyo badan aad loogu kariyey ilaa uu sidii Boorash ka noqdo). Hilibkii saliiqa lagu dari jirey & alaabtii kale warkood ma jiro. Mar kasta oo aan wax ka mid ah cuno, isla markiiba waan soo tuurayey; caloosha & mindhicirrada midna kuma joogsanayn.</p>
+                <p>Waxay ahayd billowga bisha Shawwaal, maadaama wakhtiga dhakhaatiirtu ii qabteen uu ahaa bisha Shawwaal oo keliya, Waxaan akhrinayey hadalka Rabbigey anigoo si dhab ah u rumaysan in kan wax la'aan iga abuuray uu i noolayn karo. <em class="dhikr">Allaahu Akbar.</em> Habeenkii ma aan seexanayn, maxaan seexdaa iyadoo bil kadib aan hurdo dheer geli doono! Waxaan taagnaa Rabbigey hortiisa, waxaan akhrinayey Qur'aanka waana la faqayey Rabbigey.</p>
+                <p>Habeen ka mid ah habeennada, 3 meelood qaybta dambe ee habeenka, ayaan Rabbigey baryey duco yaab leh, waana furfurnaan xagga Ilaahay ka timid. Horteed, haddii qof dadka ka mid ah uu xanuunsado oo la yiraahdo &ldquo;Cabdixaliim kaalay ruqyo ku aqri,&rdquo; waannu fariisan jirney waxaanna akhrin jirney Faatixada Kitaabka, Ilaahay SWT-na wuu bogsiin jiray. markaas ayaan habeen ka mid ah, qeybtii hore ee bisha Shawwaal, fariistay Rabbigey hortiisa:</p>
+                <blockquote class="wisdom-box">
+                    &ldquo;Yaa Allaah, gacanta ayaan saari jiray oo Faatixada ku akhrin jiray addoommadaada hebel & hebel markaas ayey idankaaga iyo naxariistaada ku bogsan jireen. Waana kan anigoo hortooda fadhiya, oo aan gacmahaaga ku jiro. Albaabbadii aadanaha waa la igu xirtay, wax albaab ahna ma jiro kan adiga kuu furan mooyee. Yaa Allaah, caawa anigaa uga mudan inaad gacanta i qabato oo i bogsiiso.&rdquo;
+                    <cite>&mdash; Ducadii 3 Meelood Meeloodka Dambe ee Habeenka</cite>
+                </blockquote>
+                <p><em class="dhikr">Allaahu Akbar.</em> Haddii addoonku albaab ka xirmo, Ilaahay SWT wuxuu u furaa albaabbo.</p>
+            </section>
+
+            <section class="chapter">
+                <p>Ducadaas kadib & qeybtii hore ee bisha Shawwaal kadib, waxaan dareemay in caafimaadkaygu ka soo raynayo. <em class="dhikr">Subxaanallaah.</em> Waxaan billaabay inaan dalbado qaar ka mid ah cuntooyinkii la iga mamnuucay. Xaaskaygii way iga celinaysay cuntooyinka, aabbahayna, Allaha u naxariistee, wuxuu dhahayey: &ldquo;Siiya, ninkani wuu dhimanayaa ee maxaad ka doonaysaan? Siiya waxay naftiisu rabto (cunno & cabitaan). Ha cuno wuxuu rabo; maadaama uu yahay nin dhimanaya Bil ama 15 maalmood kadib, ha cuno.&rdquo; Markaas ayaan billaabay inaan cuno cuntooyinkii la iga mamnuucay, waxaanna arkay jirka oo degaya oo si dhib la'aan ah u qaadanaya iyadoo aanu sidii hore u diidayn. <em class="dhikr">Subxaanallaah.</em></p>
+                <p>Kadib, Dr. Samiir Zamzami Allaha barakeeyee, wuxuu qoraallo u diray qaar ka mid ah xarumaha caafimaadka ee Hindiya & boqortooyada dibaddeeda. Waxay yiraahdeen: &ldquo;Waa suurtagal in Beer la beero; waxaa jira rajo ah beer-beeris.&rdquo; Wuxuu ii sheegay inay jiraan laba xarun oo beer-beeridda sameeya, mid waxay ku taal Maraykanka, midna Masar, xarun la yiraahdo <strong>Daarul Fu'aad</strong> oo ku taal waddada 6da Oktoobar ee Qaahira.</p>
+                <p>Markaas ayaan u diray walaalahayga jooga Masar; waxay qaateen raajooyinkii, baaritaannadii & warbixinnadii, waxayna la tageen xaruntii. Waxay la tashadeen xarumaha Japan & Faransiiska, 5 maalmood kadibna waxay ku soo jawaabeen in beer-beeristu suurtagal tahay. Bishii Shawwaal way dhammaatay addoonkii Ilaahayna weli ma dhiman. <em class="dhikr">Allaahu Akbar.</em> Waxaa la galay bishii Dul-Qacdah anigoo weli nool, ilaa walaalkay ii sheegay inaan Masar ku laabto.</p>
+                <p>Ehelkaygii waan macasalaameeyay, Masar ayaana u safray. Garoonka diyaaradaha waxay iiga qaabileen gaari ambalaas ah, anigoo lugahayga ku socda, dareemayana oo ku kalsoon in Rabbigay SWT i bogsiiyay, isla markaana ay dhacday arrin gebi ahaanba beddeshay xaaladda.</p>
+            </section>
+
+            <section class="chapter">
+                <p>Markii aan tegay <em>Daarul Fu'aad</em>, xaruntii beer-beerista, waxay billaabeen raajooyin, baaritaanno & muunado laga qaaday beerka. Markaas buu dhaqtarkii i daweyn lahaa yiri: &ldquo;Aaway bukaankii?&rdquo; Waxay yiraahdeen: &ldquo; waa kan hortooda fariya.&rdquo; Wuxuu yiri: &ldquo;Maya, kan bukaankii ma ahan. <em class="dhikr">Subxaanallaah.</em> Kani bukaankii waraaqihiisa caafimaad noo soo dirteen  ma aha.&rdquo;</p>
+                <p>&ldquo;Dhaqtar, raajooyinkii & baaritaanadii ayaan haysanaa oo waannu dirnay...&rdquo; Wuxuu yidhi: &ldquo;Waan idinku raacsanahay arrintaas, laakiin warbixinnada baaritaanka ee maanta la sameeyay, raajooyinka & muunaduhu waxay sheegayaan inaan ninkani aanu bukaan ahayn.&rdquo; Mar kale ayaa la yiri malaha shaybaarka ayaa khaldamaye, Baadhitaanno kale ha lagu celiyo, isla sidii markay noqotay ayaa haddana shaybaarro kale ka samaynay, dhammaantoodna waxay isku raaceen in aanuu wax xanuun ahi jirin.</p>
+                <p>Dhaqtarkii baa si deggen ii ag fariistay, wuxuuna igu yiri:</p>
+                <blockquote class="wisdom-box">
+                    &ldquo;Wiilkaygiiyow, maxaad ugu adkaysanaysaa inaad xanuunsan tahay? Bukaan ma tihid. Waxaad leedahay beer cusub oo la beeray 2 bilood ka hor. <em>Subxaanallaah.</em> Beer ilmo saqiir ah! Waxaa laga yaabaa inuu jiro oo cimrigiisu yahay bil ama 2 bilood; wuu dhow yahay. Xitaa weli ma qaadan midabkii caadiga ahaa ee beerka. Waa hagaag, bax oo iska tag.&rdquo;
+                    <cite>&mdash; Dhaqtarka Takhasuska ah, Daarul Fu'aad, Masar</cite>
+                </blockquote>
+                <p>Waan baxay, anigoo si dhab ah ugu kalsoon hadalkan, markii aan habeenkii Rabbigey baryayey, Rabbigey SWT wuxuu ajiibay ducadaydii. <em class="dhikr">Allaahu Akbar.</em> Boqortooyadii (Sucuudiga) ayaan ku laabtay, isbitaalladii aan isaga daba laaban jirey ayaanna ku noqday. Mar kasta oo aan isbitaal tago, baaritaan bay ii sameeyaan, markaas buu dhaqtarku yiraahdaa: &ldquo;Maxaa dhacay? ma Beer cusub baa laguu beeray?&rdquo; Waxaan iraahdaa: &ldquo;Haa.&rdquo; &ldquo;Xaggee laguugu beeray?&rdquo;</p>
+
+                <div class="climax-box">
+                    <p>&ldquo;Waxaa ii beeray Rabbul Caalamiin.&rdquo; &mdash; Allaahu Akbar.</p>
+                </div>
+            </section>
+
+        </article>
+    </main>
+
+    <footer>
+        <a href="https://www.facebook.com/reel/1021239653718854" target="_blank">Tarjumad Af Soomaali ah &bull; Qissada Sh. C/Xaliim C/Muncim</a>
+    </footer>
+
+    <script>
+        window.addEventListener('scroll', () => {
+            const winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+            const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const scrolled = (winScroll / height) * 100;
+            document.getElementById('progressBar').style.width = scrolled + '%';
+        });
+    </script>
+</body>
+</html>
