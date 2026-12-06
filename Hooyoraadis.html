@@ -1,0 +1,628 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hooyoraadis</title>
+<SCRIPT TYPE="text/javascript">
+<!--
+function popup(mylink, windowname)
+{
+if (! window.focus)return true;
+var href;
+if (typeof(mylink) == 'string')
+   href=mylink;
+else
+   href=mylink.href;
+window.open(href, windowname, 'width=600,height=500,scrollbars=yes, left=330, top=100');
+return false;
+}
+//-->
+</SCRIPT>
+<link rel="stylesheet" type="text/css" href="hooyoraadiscss.css">
+<style type="text/css">
+
+/* overflow-x:hidden horizontal */
+/* overflow-y:hidden vertical */
+
+/*     "Trebuchet MS", Helvetica, sans-serif;    Verdana, Geneva, sans-serif;   "Lucida Console", Monaco, monospace;
+
+"Lucida Sans Unicode", "Lucida Grande", sans-serif; Impact, Charcoal, sans-serif; Arial, Helvetica, sans-serif;
+
+"Arial Black", Gadget, sans-serif;
+
+ */
+
+
+* {
+	font-family: arial, sans-serif;
+	margin:0px;
+	padding:0px;
+	border:0px;
+	border-collapse:collapse;
+	}
+
+body {
+	width:100%;
+	background:#009900; 
+	}
+
+#main {
+	width:85%;
+	margin:0px auto;
+	border:0px solid #f00;
+	}
+
+table.tbl {
+	background:#ffffff;
+	width:100%;
+	margin:0px auto;
+	padding:2px 10px;
+	border-collapse:collapse;
+	}
+
+.tblhoyo {
+	width:100%;
+	margin:0px auto;
+	border:2px solid #00f;
+		}
+
+.tblhoyo td {
+		font-size:12px;
+		padding:2px;
+		}
+
+
+.tblhoyo td:nth-child(2) {
+		background:#ffffff;
+		width:1%;
+		font-size:10px;
+		}
+
+.tblhoyo td:last-child { background:#ffffff; font-size:9px; padding:0px 0px 0px 2px;}
+
+tr.ku { background:#ffff33; border:2px solid #ff0000; }
+
+th {
+	background:#009900;
+	font-size:18px;
+	color:#ffffff;
+	padding:0px;
+	border:1px solid #f00;
+	}
+
+
+table.tblhoyo td:nth-child(2) {
+    background: #ffffff; color:#0000ff; font-weight:bold;
+}
+
+td {
+	font-size:16px;
+	font-weight:normal;
+	line-height:20px;
+	padding:4px 10px;
+	border:1px solid #999999;
+	}
+
+td.ttl {
+	background:#ffffff;
+	font-size:18px;
+	color:#0000ff;
+	font-weight:bold;
+	text-align:center;
+	line-height: 30px;
+	padding:2px;
+	}
+
+
+hr {
+	background:#0000FF;
+	width:100%;
+	height:4px;
+	}
+
+a:link { text-decoration:underline; }
+a:visited { color:red; }
+a:active { color:green; }
+a.gdd { color:#ff0000; }
+a.linki { font-size:12px; color:#F00; }
+
+a:hover { text-decoration:underline; }
+
+b.yrs { font-size:14px; color:#000000;  font-weight: normal;}
+div.wyn {
+	background:#ffff00;
+	font-size:16px;
+	color:#ff0000;
+	font-weight:bold;
+	text-align:center;
+	text-decoration:none;
+	
+	line-height:28px;
+	}
+span.mjn { font-size:16px; color:#ff0000; font-weight: bold; }
+span.gdd {
+	background:#ff0000;
+	color:#ffffff;
+	}
+
+b { font-size:12px; color:#ff0000; font-weight: 900;}
+b.gaar { background:white; font-size:16px; text-decoration: underline; }
+
+br {
+  content: "";
+  margin-bottom: -12px;
+  display: block;
+  font-size: 24%;
+	line-height:2px;
+}
+
+
+span.gddwyn {
+	background:#ff0000;
+	font-size:20px;
+	color:#ffffff;
+	}
+
+pre {  
+ overflow-x: hidden; /* Use horizontal scroller if needed; for Firefox 2, not needed in Firefox 3, hadanan none dhihin ee auto iraa hoosu scrol u samaynaa */
+ white-space: pre-wrap; /* css-3 */
+ white-space: -moz-pre-wrap !important; /* Mozilla, since 1999 */
+ white-space: -pre-wrap; /* Opera 4-6 */
+ white-space: -o-pre-wrap; /* Opera 7 */
+ /* width: 99%; */
+ word-wrap: break-word; /* Internet Explorer 5.5+ */
+}
+
+
+/* Mobile-friendly layout */
+html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+}
+body {
+    width: 100%;
+    background: #f3f5f3;
+    color: #222;
+}
+#main {
+    width: 100%;
+    max-width: none;
+    margin: 0 auto;
+    padding: 0;
+    box-sizing: border-box;
+}
+table.tbl {
+    width: 100%;
+    padding: 0;
+    background: #fff;
+}
+table.tbl td {
+    padding: 2px 3px;
+    overflow-wrap: anywhere;
+}
+td.ttl {
+    font-size: 17px;
+    line-height: 1.3;
+    padding: 2px;
+}
+pre {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    word-break: normal;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.4;
+    margin: 0;
+    padding: 0;
+}
+.tblhoyo {
+    width: 100%;
+    table-layout: auto;
+    border-collapse: collapse;
+}
+.tblhoyo td,
+.tblhoyo th {
+    overflow-wrap: anywhere;
+    word-break: break-word;
+    padding: 1px 2px;
+    line-height: 1.25;
+}
+.tblhoyo td {
+    font-size: 13px;
+}
+.tblhoyo td:nth-child(2) {
+    width: auto !important;
+    white-space: normal;
+    font-size: 12px;
+}
+a {
+    overflow-wrap: anywhere;
+}
+
+@media screen and (max-width: 600px) {
+    #main {
+        padding: 0;
+    }
+    table.tbl td {
+        padding: 1px 2px;
+    }
+    td.ttl {
+        font-size: 16px;
+        line-height: 1.25;
+        padding: 2px 1px;
+    }
+    pre {
+        font-size: 15px;
+        line-height: 1.4;
+    }
+
+    /* Keep table rows horizontal and compact on mobile */
+    .tblhoyo {
+        display: block;
+        width: 100%;
+        border: 1px solid #777;
+    }
+    .tblhoyo tbody {
+        display: block;
+        width: 100%;
+    }
+    .tblhoyo tr {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        width: 100%;
+        box-sizing: border-box;
+        padding: 1px 2px;
+        margin: 0 0 2px;
+        border: 1px solid #b8b8b8;
+        background: #fff;
+    }
+    .tblhoyo tr.ku {
+        background: #fff8cc;
+        border: 1.5px solid #d22;
+    }
+    .tblhoyo th {
+        display: block;
+        width: 100%;
+        box-sizing: border-box;
+        font-size: 14px;
+        line-height: 1.3;
+        padding: 2px;
+        overflow-wrap: anywhere;
+    }
+    .tblhoyo td {
+        display: inline-block;
+        width: auto !important;
+        max-width: 100%;
+        box-sizing: border-box;
+        min-height: 0;
+        padding: 1px 3px;
+        border: 0;
+        border-right: 1px solid #e0e0e0;
+        background: transparent !important;
+        color: #222 !important;
+        font-size: 14px;
+        line-height: 1.3;
+        overflow-wrap: anywhere;
+        word-break: break-word;
+    }
+    .tblhoyo td:first-child {
+        color: #0754a6 !important;
+        font-weight: bold;
+        padding-left: 1px;
+    }
+    .tblhoyo td:nth-child(2) {
+        color: #0000ff !important;
+        font-weight: bold;
+        width: auto !important;
+    }
+    .tblhoyo td:empty {
+        display: none;
+    }
+    .tblhoyo td:last-child {
+        border-right: 0;
+    }
+    .tblhoyo td b {
+        font-size: inherit;
+    }
+    hr {
+        margin: 6px 0;
+        height: 2px;
+    }
+    div.wyn {
+        font-size: 14px;
+        line-height: 1.35;
+        padding: 2px 3px;
+        overflow-wrap: anywhere;
+    }
+}
+
+</style>
+</head>
+<body>
+<div id="main">
+<table class="tbl"><tr><td class="ttl">HOOYO LA DAYACAY & CUQUBADEEDII 16-8-2013<br>Anoo 50 Jir ah waxan baaris dheer kaddib ogaaday:</td></tr>
+<tr><td class="td1"><pre>
+
+<table class="tblhoyo">
+<tr><th><a href="http://www.aamaguul.com/hooyo/gbi/hooyoraadis/0-riximnode.html" target="_blank">Riximnode</a></th></tr>
+<tr><th colspan="10">Ehelkii 'Ayeydeyda Hooyo' Xabibo Cali Lugayare Aadanyare Cali Yusuf Xasanley Mud</th></tr>
+<tr><td>01</td><td>XasanleyAliYusuf</td><td></td><td></td><td>Xasan</td><td><b>Faaraxshiil</b></td><td>Cali</td><td>Lugayare</td><td>Aadanyare</td><td><b>AliYusufXasanley</b></td></tr>
+<tr><td>02</td><td>XasanleyAliYusuf</td><td></td><td></td><td>Kaltuumo*</td><td><b>Ruqiya</b></td><td>Cali</td><td>Lugayare</td><td>Aadanyare</td><td><b>AliYusufXasanley</b></td></tr>
+
+<tr><td>03</td><td>XasanleyAliYusuf</td><td>Safiyolabaale*</td><td>Hawo</td><td>Abdi</td><td>Geeddi</td><td>Cali</td><td>Lugayare</td><td>Aadanyare</td><td><b>AliYusufXasanley</b></td></tr>
+
+<tr><td>04</td><td>XasanleyAliYusuf</td><td>Ali</td><td>Hawo</td><td>Abdi</td><td>Geeddi</td><td>Cali</td><td>Lugayare</td><td>Aadanyare</td><td><b>AliYusufXasanley</b></td></tr>
+<tr><td>05</td><td>XasanleyAliYusuf</td><td>Max'ud</td><td>Roble*</td><td>Axado</td><td>Geeddi</td><td>Cali</td><td>Lugayare</td><td>Aadanyare</td><td><b>AliYusufXasanley</b></td></tr>
+<tr><td>06</td><td>XasanleyAliYusuf</td><td></td><td></td><td></td><td>Max'ud</td><td>Cali</td><td>Lugayare</td><td>Aadanyare</td><td><b>AliYusufXasanley</b></td></tr>
+<tr class="ku"><td>07</td><td>XasanleySamatarYare</td><td></td><td>MAX'ED((ANIGAN))</td><td>AminoAderAxmd*</td><td><b>XABIIBA</b></td><td>Cali</td><td>Lugayare</td><td>Aadanyare</td><td><b>AliYusufXasanley</b></td></tr>
+<tr><td>08</td><td>SARUUR</td><td></td><td>ShXasan</td><td>ShiikhowSahal*</td><td>Culuso</td><td>Cali</td></td><td>Lugayare</td><td>Aadanyare</td><td><b>AliYusufXasanley</b></td></tr>
+<tr><td>09</td><td>SARUUR</td><td></td><td>xajiAbukar*</td><td>KhadijaSahal*</td><td>Culuso</td><td>Cali</td></td><td>Lugayare</td><td>Aadanyare</td><td><b>AliYusufXasanley</b></td></tr>
+
+
+<tr><td>10</td><td>???</td><td>AkdrMudMalinJuun Hoyadi:Faadumo</td><td>Xasan</td><td>Maxamad</td><td>Orey</td><td>Cali</td><td>Lugayare</td><td>Aadanyare</td><td><b>AliYusufXasanley</b></td></tr>
+
+
+<tr><td>11</td><td>XasanleyAliYusuf</td><td></td><td>Max'edHoodaqo*</td><td>Madino</td><td>Orey</td><td>Cali</td><td>Lugayare</td><td>Aadanyare</td><td><b>AliYusufXasanley</b></td></tr>
+<tr><td>12</td><td>AYANLECAYR</td><td>ShXasanJannagale*</td><td>KadijaXalane*</td><td>Fadumo</td><td>Orey</td><td>Cali</td><td>Lugayare</td><td>Aadanyare</td><td><b>AliYusufXasanley</b></td></tr>
+<tr><td>13</td><td>XasanleyAliYusuf</td><td></td><td>Xaydar</td><td>CulusowGacamey</td><td>Roble</td><td>Cali</td><td>Lugayare</td><td>Aadanyare</td><td><b>AliYusufXasanley</b></td></tr>
+<tr><td>14</td><td>Maryam AxmadCabdiJimcRoblOmarAdde</td><td>xabiibo</td><td>Roble</td><td>CulusowGacamey</td><td>Roble</td><td>Cali</td><td>Lugayare</td><td>Aadanyare</td><td><b>AliYusufXasanley</b></td></tr>
+
+
+<tr><td>14</td><td>Murusade</td><td>Khalif</td><td>aabbihi?</td><td>Xabiiba</td><td>Roble</td><td>Cali</td><td>Lugayare</td><td>Aadanyare</td><td><b>AliYusufXasanley</b></td></tr>
+
+<tr><td>15</td><td>Xasanley aliYusuf</td><td>Muuse</td><td>XajiBuraale*</td><td>Madino</td><td>Jiisow</td><td>Xaamud</td><td>Lugayare</td><td>Aadanyare</td><td><b>AliYusufXasanley</b></td></tr>
+<tr><td>16</td><td>YbrDhawrakaceCayilwaa</td><td>Warda* Faduma</td><td>Xirsi</td><td>X-Axmad</td><td>Khayrre</td><td><a href="shiikhowV.html" onClick="return popup(this, 'notes')">Shiikhow</a></td><td>Lugayare</td><td>Aadanyare</td><td><b>AliYusufXasanley</b></td></tr>
+
+
+<tr><td>17</td><td>YbrDhawrakaceCayilwaa</td><td>Mxmd</td><td>Xasan</td><td>X-Axmad</td><td>Khayrre</td><td><a href="shiikhowV.html" onClick="return popup(this, 'notes')">Shiikhow</a></td><td>Lugayare</td><td>Aadanyare</td><td><b>AliYusufXasanley</b></td></tr>
+
+
+<tr><td>18</td><td>xasanleyGaagaab</td><td>ShAxmdNur</td><td>XajiAdan*</td><td><a href="makoKhayrreV.html" onClick="return popup(this, 'notes')">Mako</a></td><td>Khayrre</td><td>Shiikhow</td><td>Lugayare</td><td>Aadanyare</td><td><b>AliYusufXasanley</b></td></tr>
+<tr><td>19</td><td>Xasanley aliYusuf</td><td>C-QadirOromo*</td><td>XasnaX Adam*</td><td>Mako</td><td>Khayrre</td><td>Shiikhow</td><td>Lugayare</td><td>Aadanyare</td><td><b>AliYusufXasanley</b></td></tr>
+<tr><td>20</td><td>AliYusufXasanley</td><td>Nuura*</td><td>Maxamud</td><td>X.Axmad</td><td>Khayrre</td><td>Shiikhow</td><td>Lugayare</td><td>Aadanyare</td><td><b>AliYusufXasanley</b></td></tr>
+<tr><td>21</td><td>AliYusufXasanley</td><td>C-QadirOromo*</td><td>MaclmOsman</td><td>Hiiroole</td><td>Cabdulle</td><td>Shiikhow</td><td>Lugayare</td><td>Aadanyare</td><td><b>AliYusufXasanley</b></td></tr>
+<tr><td>22</td><td>AliYusufXasanley</td><td>Xareed</td><td>MaclmAxmad</td><td>Hiiroole</td><td>Cabdulle</td><td>Shiikhow</td><td>Lugayare</td><td>Aadanyare</td><td><b>AliYusufXasanley</b></td></tr>
+
+<tr><td>23</td><td>XasanleyAliYusuf</td><td>Max'ud & Maxmd</td><td>Axmadselel</td><td><!--Hiiroole-->Xalane</td><td>Cabdulle</td><td>Shiikhow</td><td>Lugayare</td><td>Aadanyare</td><td><b>AliYusufXasanley</b></td></tr>
+
+<tr><td>24</td><td>XasanleyAliYusuf</td><td>Xusen</td><td>C-CazizMiinayste</td><td>Osman</td><td>Cabdulle</td><td>Shiikhow</td><td>Lugayare</td><td>Aadanyare</td><td><b>AliYusufXasanley</b></td></tr>
+
+
+<tr><td>25</td><td>YEBERdhawrkace</td><td></td><td>Klf M Warsme(Cadale)</td><td>Xaawo</td><td>Wardheere</td><td>Cali</td><td>Lugayare</td><td>Aadanyare</td><td><b>AliYusufXasanley</b></td></tr>
+
+
+<tr><td>26</td><td>XasanleyAliYusuf</td><td></td><td></td><td></td><td>Yaryaro</td><td>Shiikhow</td><td>Lugayare</td><td>Aadanyare</td><td><b>AliYusufXasanley</b></td></tr>
+
+</table>
+<!-- Adam*</td><td>Mako</td><td>Khayrre</td><td>Shiikhow</td><td>Lugayare</td><td>Aadanyare</td><td><b>AliYusufXasanley</b></td></tr> -->
+Khaliif (Murusade) hoyadis waa Amina M. Saydaxmad Adam Guuleed Gaagaab Xasanley, dhinac kale waxa soo gala Yabadhaalo?
+
+<b>Mako Khayrre Shiikhow Lugayare waxay dhashay:</b>
+1- Sh. AxmadNuur X. Adam Mud Guled Gaagaab
+2- C-Caziz X.Adam
+3- MacalimMukhtaar X.Adam
+4- C/Xafiid (C-hi) X.Adam (shukriMalaysia abbahed)
+5- Xasna X. Adam oo iyaduna dhashay <b>C-QadirOromo</b>* MacalimCisman Hiirole Shiikhow Lugayare
+
+<b>safiyoMud CabdiDhere waa safiyo labaale</b> <b><u>(ilmo bashr csmd + AkrimGobale)</u></b> hoyadod, iyada hoyadedna waa Hawo Abdi Gedi Ali Lugayare
+Cabdi(madobe) xasan wehelie waxa dhashay Mayan Cumar Rooble Cumarcadde Afrax Cali Yusuf
+Guure MacalimMukhtar MacalimAxmadsalal Hiiroole C/Le Shiikhow Lugayare Adamyare cali yusuf
+Xaawo Aadan(gardhere) Max'ud Cumar Max'ed Cisman Abiikar Max'ed Cali Yusuf, hoyadedna Fadumo Xasan Aadan Nuur Cumar(cadde) Afrax Cali Yusuf
+
+<b>XajiAbukar Tel:252618795131</b>
+
+<b>Culuso cali lugayare 7 ayey dhashay, 3 wiil & 4 gabdhood:</b>
+1- shiikhow sahal wuxu dhalay ShXasan (shekh caalima saruura jawle deggan)
+2- mud sahal
+3- cabdi sahal
+4- madino sahal
+5- kadijo sahal wxy dhashay XajiABukar
+6- fadumo sahal
+7- xawo sahal
+
+<b class="yrs"><b>== Max'ud cali lugayare</b> wuxu dhalay islaan waxay sii dhashay ilmo cali shire mataanihihii, <b>== Culusowgacaney roble cali lugayare</b> wuxu dhalay xaydar (waxa shegay MudRoble) <b>== Jannagale hoyadiis waa</b> Khadiija xalane c/le shiikhow axmd adan cali yusuf, iyada hooyadeedna waa Fadumo Orey Cali Lugayare<b>== ayeyo xabibo</b> 7 qof saqiirnimo ku aastay, ayeyo ruqiyana waxay dhashay 2 habaryrar oo midu tahay kaltuumo. <b>==</b> 02- Kaltuumo (ubax c/smd ayaa taqaannay)  <b>== Hawo Abdi Gedi Ali</b> waxay u dhaxday Mclm Mud Selel, & Mud(labaale) Abdi DHiblawe dhuxulow, Waxay dhashay waxa kamida Ali Mclm Mud Mdlm Ahmd Selel & Safiyo Labaale o dhashay ilmo bashir csmd <b>==</b> <b>ShXasan Shiikhow Sahal</b> waa caalim saruur, deggan Jawle, (aabbihiis Shiikhow hooyadiis waa Culuso ALi Lugayare) <b>== Wadaad Lo'lena waa sarur</b>, shXasan ayey ilmo abti & ilmo edo yihiin, o hoyadis waxa dhashay culuso cali, <b>== Mud Roble Jimcale</b>, ayeydiisa aabbe waxa dhalay Ayeydey xabibo walaalked, amaba hoyadey waxa dhashay <b>xabiba cali</b>, ayeydisa aabbena waxa dhalay <b>geeddi cali</b>, Hoyo amino waxay Mud u tahay, waxa ay ubax u tahay wiilkuu dhalo c/raxman kadijo craxman, <b>== Sh Xasan Ali Omar Mud (Jannagale)</b> ayaanle-cayr, Eybakar, Qurbac, Mahad-alle, hadda jooga Guriceel, waa reer Orey Cali Lugayare, <b>== Maxamad Weheliye Adan Gardhere (hoodaqo)</b> waxa dhashay madino orey ali lugayare</b>.
+<HR>
+hbryr faadumo waxay dhalatay 1945, hadda 12-7-2020 waa 75 jir, waxay 4 kaweynthy ShcaliSiinaay, waxayna isugu sii xigaan Xaawo, xaliimo, A-Nur o dhintay, kulli 3 bay kala weynyhn hbryr maahee oo ShAli 4 kaweyn,
+
+---------------
+
+xaliimaAsnaado waxa qabay mudAxmadAdanGoojoo sh craxman m a adan goje aderkiisa, wiilya gabarey u dhashay oo 3doodiiba isku mar dhinteen,
+
+isku xigga reer adeerAxmad waa: xaliimoAsnaado, C-calim, Amina, crxim, arxman, fadumo, C-qadir uur ku her <u><b>7 sano ???</b></u> ku dhintay,
+
+Hbryr waxay tiri: C-Raxman 2 iga weynaa, C-Raximna 3 ayuu ka sii weynaa, aminona 1 ayey ka sii weynayd, C-Calimna 2 ka weynaay, taas macnaheedu waa: <b>Asnaado 1935, C-Calim DOB 1937, Amina 1939, Crxiim 1940, Crxmn 1943, Fadumo 1945, C-Qadir 1952</b>.
+
+awowe aderAxmd 76 mootanyahay 2021ka wuxu geeriyooday 1945 hbryr fadumo oo <u><b>3 habeen ???</b></u> jirtuu dhintay, khamis laqabtay maqrib sabtina dhintay sida aabbe mclm asmd aun.
+
+awowe <b>aderAxmad</b> hoyadi waa khayra xasan wardheere <b>(saleeban reer ugaas m roble)</b>, walaasheed fadumo ugas M na dhashay <b>seefweyn, chi, saynabo,..</b>
+awowe x. adan dhashay <b>rer Mcumar</b>,
+awowe gedaqorow dhashay hooyadi waa ina xalane aadan <b>yeberdhawrakace</b>,
+xaaji M axyaawadani dhashay <b>Mcumar</b>, ayeydiis hooyona waa ina <b>guuleed gaagaab</b>
+
+habryr faadumo aderAxmad Hoyaded waa salado shiikhow xasan M(<b>(yeberdhawrakace)</b>, dhashay iyadana Madino Caliyare o <b>gadidXasanleya</b>, sii dhashay o ah hbryar ayeydeda 2aade hooyo waa <b>Daarood Marreexaan reer xalane islaweyn</b>,
+
+nimco liibaan = ayeydeed aabbahed dhashay dahabo qaley waa cabsiiye m.cumara,  cirbad barre yeberdhawrakace
+
+<hr>
+
+Fadumo Abdi <b>Dhiblawe</b> dhuxulow oo dhashay seydAxmad Macalim C/samad, waxay la dhalatay Max'ud (labaale) Abdi dhiblawe oo ay ilmo u dhashay Hawo Abdi geeddi Ali lugayare, oo u dhashy <b>(safiyo labaale</b> o u dhaxday <b>BashiirC/samed</b>, & Max'ed Roble Jimcale <b>(goobaale)</b> oo ay u dhashay <b>C/Karin)</b>.
+
+Yacni Hawo Abdi Gedi waxay ilmo u dhashay Mud Abdi dhiblwe o SeydAxmad Abtigisa + mclm mud Amhd selel 
+
+mclm mud selel wuxu qabaa edo xaliimo sh + xawo abdi gedi ali lugayare
+
+<b>NB: Maryam AxmadCabdiJimcRoblOmarAdde waa Xaaska Xasan A-Raxmim AderAxmad</b>
+
+<HR>
+<b>REER CAALIN BADANE yabaal Faarax Hassan Jibriil Mohamed Kulmiye Cabsiiye</b>
+1- Adan Caalin wuxuu dhalay reer Roble aden, Malin Aden iyo Cabdulle Adan (<b>Cabdulle Coofey</b>).
+2- Qaylshe Caalin (wuxudhly Ahmed).
+3- Faarax Caalin (wuxudhly Cusman), Cusmaanna wuxdhly (Xaamud, Abdi, Jama, Mumin & Hasan).
+4- Guuleed Caalin wuxudhly(Ali).
+5- Hassan Caalin
+6- Cali Caalin
+7-
+
+<b>MAXAMAD CAALIN BADANE WUXUU DHALAY:</b>
+1- Madina Mohamed Caalin wxaydhashay (Elmi Gidir <b class="gaar">Daarood Marreexaan Reer siyad Xuseen</b>)
+2- Hasna Mohamed Caalin waxaydhashy (Ali Jimale shirwac <b class="gaar">Hiiroole</b>)
+3- Kheyra Mohamed Caalin waxaydhashy (ilmo Kullane Guutaale <b class="gaar">Hiiroole</b>)
+4- a)- <b>Qundhaco Maxamad Caalin</b> oo dhashay <b>(Jama axmad & ShAdam Axmd)</b> aabbahod axmed abtidonna waxa dhashay <b>Isniino Geesey Furre <b class="gaar">Habar eji</b></span></b>, b)- JimcaleBigbig, c)- Mohamed & d)- Cumar.
+5- Omer Mohamed Lugoole wuxuu sii dhalay ???
+6- Cali-goley Max'ed Caalin ???
+6- Jimcaale Max'ed Caalin wuxu dhalay Faarax-Xoosh <b>(BURYAR)</b> 
+
+<HR>
+<b><u>CAYR inta geeska afrika WAA</u></b>
+- <b>Yeber iyo Tolweyne</b>, Yeber waa Yabadhaalo (Wece & Muculle).
+- Wece waa Yabadhaalo (Sabbuux & Sunnadnabi), Sunnadnabi (Hiraabay & Aaldheere oo ah Moalin Hassan garaad)
+- Mucli  wuxuu dhalay H-Eji & habar Islaaleed, Maxamed Abti Edeg.
+- 4ta Abti Edeg, waa Dhawra Kece & Sabuux oo <b>isku hooyo ah iskuse qaaraan ahayn</b>.
+- H/Eji & Qoorcas waa isku qaaraan.
+- Abti Edeg waa DhawraKece oo ah yaber dhawrakace.
+- <span class="sixid">Samadoor Dhawrakace waa Hassan Samadoorte & Samadoor Dhawrakece?.</span>
+
+<HR>
+<b class="gaar"><u>5ta Caroole Axmad:</u></b>
+1.Babaanshe 2.Ayaanle & 3.Suubiye hooyadood waa <b>ina Hassan Gaalshire Daarood Marreexaan</b>.
+4.Caalin & 5.Cabsiiye hooyadood waa <b>Faduma suufi Ali Kobdheer, Daa'uud Abgaal</b>
+<b class="gaar">4ta  Kulmiye:</b>
+- Jibriil Mohamd Kulmiye (Hiiroole iyo Aflah Mohamed) <b class="gaar">bah Caddey Abgaal</b>
+- Maxamud Mohamed & Osman Mohamed waa <b class="gaar">bah Xawaadle</b>
+ <span class="sixid">
+- Jibriil Mud, Shareecade Mud
+& Hassan Mohamud waa isku qaaraan</span>
+
+<HR>
+<b class="gaar">8 da Xasanley:</b>
+- 1.Ali Yusuf Xasanley & 2.Xalane hooyadood waa Faduma Dhuujaan, <b>Yeberdheere</b>
+- 3.Gadiid & 4.Faarah? waa bah <b>madaxdiir</b> ???
+- 4ta (2da Mataano 5.Samatarmtn, 6.Muuminmtn, 7.Wardhere & 8.Cumar waa <b>bah Cayla Coon, Daarood Celi Marreexaan</b>
+9.Samatar weyne kaligi waxa dhashay <b>Cayla Eedadeed isla Daarood Celi Marreexaan</b>
+<b class="gaar">Jiiwo waa kee?</b>
+<HR>
+
+<b>Gaagaab waa 4:</b>
+Guuleed ------>
+Xuseen
+Rooble
+Jimcaale
+
+<b>Aadam</b> Mud Guled
+<b>Axmed</b> Mud Guled
+<b>Maryan</b> mud guuleed = cabdulqadir cali mumin
+<b>Madino</b> = sh c-xaq +mcln ckrm + bidixdheer
+<b>Fadumo</b> = weheliye khayrre saleban cabdigaaba  godinlabe ku aasan (cabdigaab waa jufo hoosaad <b class="gaar">Dashame</b>)
+<b>Axado</b> = yaraankii = macalin xusen axmad adan goje <b class="gaar">bah abgaal</b> farax abgaal (ama Farax > Warfaa(<b>jufo hoosaad Farax</b>) By:Ubx.
+<HR>
+<b>Ubax saygeeda</b>:
+Sh mud Whelie Carraale Xayle Jimcaale , saleebaan > <b>Dashame > F-Roble > M-Xasan</b>
+<HR>
+Ahi 1.AbdiJGuntiyare 2.Caasho(Xasiino?) 3.Caliyare 4.Cismam 5.Faarax 6.Xasan <b>Caalinbadane</b> (<b>waa Hiiroole</b>) waxayna dhashay C/Lahi Abdi Jama Guntiyare <b> Daarood CiiseMud</b>.
+M 1.Asamad 2.ShAdam 3.Qundhaca 4.Mxmd <b>Caalinbadane</b>
+
+Eeddo Xaliimo A (Nabadwaa) Mud Farah Adrax.. hooyadeed waa Isnino Ali M Alinbadane
+<HR>
+- xaaji cali ibraahim mud cilmi cali adan ?????
+- Macalimjama  Ali Abdi Mataan AliJiis Faarax  Xuseen Arwaaq Xuseen Abuukar Warsame <b class="gaar">dashame</b> Saleeban
+<HR>
+-----------------
+<b class="gaar">2dayda ayeeyo & 2dayda waalid 2dooda ayeeyo:</b>
+<b>HOOYADEY</b> waa: Aamino AderAxmad Mud Guuleed Gaagaab Xasanley...
+<b>ayeyDEYDA HOOYO</b> waa:
+Xabiibo Cali Lugayare Aadanyare Cali Yuusuf Xasanley,
+
+<b>Hooyadey ayeyDEEDA HOOYO</b> oo <b>HIIROOLE</b> ah) waa:
+Cillaamo Maxamad Gorgaay Xayle Xildiid Samatar Xasan Jibril <b>(Hiiroole)</b> Max'ad Kulmiye Cabsiiye
+
+<b>ayeyDA HOOYO(Cillaamo) Hooyadeed</b> waa: ????????
+
+<b>ayeyDa Hooyo Aabbaheed(M.Gorgaay) HOOYADIIS</b> waa: ??????????????
+
+------------------------------------
+
+<b>ayeyDEYDA</b> aabbo oo (M.Omer ah) waa:
+<b>Hawa Abdi Daa'uud</b> Elmi Mud Abdi Omar Ofle Mud <b>MAX'ED CUMAR</b> Birkaanle Cabsiiye
+<b>Madino Abdi Daa'uud</b> Elmi waxay dhashay Ali Axmad Elmi yaxye ???????
+----------------
+AABBAHEY Ayeydiisa Hooyo (<b>Daarood Marreexaana</b>) waa:
+<b>Timiro dhicisow</b> maxamad xuseen nuur Siyaad Cigaal Samatar <B>Siyaad xuseen</B> ysf mataan ciis axmad maxamad abaadir muuse warwaajecle raadamiir ammaanreer isxaaq Gaalshireedle Hodanberi baalyari awsame <b>Daarood marreexaan</b> sade.
+----------------
+
+AABBAHEY AyeyDIISA aabbo waa <b>HIIROOLE</b>):
+<b>Qundhaco M. caalin (Badane)</b> Yabaal F. Xasan <b>Jibril M. Kulmiye Cabsiiye</b>.
+
+(yaabayey yabaal faaraxow geela yaa kula leh?)
+
+A. Abtidoon hoyadis waa Isnino Geesey Furre <b>(H/Eji-Cabdalle Xasan)</b>
+<hr>
+<div class="wyn"><a href="Saynab-Osman-Ahmd.html" target="_blank">Taariikh Nololeed kooban ee Eeddo Saynab Osman Ahmed</a></div>
+<hr>
+
+m f maalin shoopshoop miinayste
+
+
+xabibo sh. mud odawaa
+hbry hooyadeed salado shiikhow xasan m abdi (Jiiwe) jiim dhigasho xoolaha
+
+kuxdin barre wxy dhashay shiikhow xasan
+culuso barrena wxy dhashay sh. mud odawaa
+------- mud ali lugayare
+xareedo barre wxy dhshy bullaale madax guduud CALI YUUSUF jufo mDheere la yiraa
+
+mudCaliLugayare+ShiikhowXasan+Sh.mudOdawaa+bullaaleMadaxguduud 4taas ilmohabreed oo 4 hooyoo isla dhashaa kala dhalay, 4toodana waxaa abti u ahaa siyaad barre rooble cabdi cumar oo yabardhawrakace oo bilaaldhawrakace oo geedi ah oo buraale ka sii ah (yabardhawrakace oo Axmadyare &buraale u kala baxa)
+
+<b class="gaar">Habaryartey Faadumo AdeerAxmad waxa ku hooyo ah</b> <b>Sh. CaliSiinaay Axmad Siyaad Barre</b> Rooble Cabdi Cumar Jimcaale Geedi C/Raxmaan Cumar Bilaal Dhawrakace <b>ama Yeberdharakace</b>,
+Sh.C/Raxmaan Sh.CaliSiinaay waxa dhashay Xabiiba Axmad Ali Jimcale <b>RoobleGurey?</b> Cabdi Cumar Jimcaale Geedi C/Raxmaan Cumar Bilaal Dhawrakace <b>ama Yeberdharakace</b>.
+
+hbryr ayeydeeda hooyo waa <b>Daarood marreexaan reer cawaale islaweyn</b>
+ilmo salaad f xaayow waxa dhashay <b>xaawo shiikhow xasan mxmd</b>
+
+adeerAxmad hooyadiis waa <b>khayrre ugaas wardheere (Saleebaan)</b>
+xAadan hooyadi waa Culuso Axmad <b>(MCumar)</b>
+mud guled gaagaab hooyadi waa <b>MCumar</b> ayeyo XaawoCabdi ayey <b>MCumar</b> isla lihiin.
+
+imloXaajiAadan bahda <b>Fadumo ugaas(Slbn)</b> oo hbryr ayeyded eeddo u tahay(ahi,seefweyn,xabiibo, saynabo,maymuuno,caa'isho)
+ahi hoyadi waa <b>faadumo ugaas mxmd (Slbn)</b>
+
+xabibo wxy dhshy ilmo m sh nuur (muxiddin &)
+saynabo wxy dhashay ilmo bidix dheer, bidixdheer(sh.armn)+axaq+akrn+sh.hi) kulligeed sh. mxd ibrahim 
+
+<b>hbryr</b> abtiyaashey,
+maymuuno wxy dhashay ilmo cali nuur sh.mud odawaa <b>(xasanmadoorte)</b>
+caaisha waxay dhshy ilmo cali nuur jimcaale <b>(samatar)</b>
+
+axmad Siyaad Barre (kuwaHbryrKuhooyaaAabahood) hooyadiis waa <b>Sacad</b> Faduma cilmi mxmd afrax kakabo oo <b>Axmadyare ah</b>, fadumana waxa dhashay Culuso Megen Calasow Cumar oo <b>jeneral daa'uud eeddadiisa</b> waa qolada macalin nuur Araxmaan <b>Abgaal Wacaysle</b>
+<hr>
+Zahra Mclm asmd:
+canabZahro mclm = hbreji
+farxiyo,shukri,ahi = hiiroole (farxiyo 4cunug leh, shukrina 1cunug weyna lugu furay)
+Basra = ybrdharkace
+mAmiin = majeereteen
+Saabiriin, Saynab = Sacad
+
+WAX UMA AYSAN DHALIN:
+foodey yeberdharkace
+? caliyusdf 
+sacad marku dhiman rabey iskafurtay
+<HR>
+<div class="wyn">ISMAIL GEEDDI CARRAALE</div>
+Faadna carraale Janaqow Rooble Xuseen cali buxuur sharey aadnCadde <b>habarcayno</b> dhashay <b>Daarood marreexaan</b> reer guuleed Faarax sida
+Sh Cabdi faarax oo dhalay:
+1. Dr. C/Caziz cabdi farax dhmbl <b>DHakhatarka indhaha garoowe</b>, 2. C-Qadir (italia jooga), 3.oktoobar, 4.xamdi, 5. Maxamad, 6. Cumar (bangaariyo ahaa)
+
+xasan-cadduun faarax dhimbl
+cawralla faarax dhmbl oo dhashay: 1.haabay, 2.Haybe, 3.Heyle, 4.Bicir, 5.C-hi & 6. gabar
+maxamad faarax dhiml wuxuu dhalay 1. aadan dhaatiye, 2.mud, 3.cusman-gadood, & 5. <b>gabar shiikhaalu qabo</b> huriway deggan.
+
+XASAN XUURSHOW XAYLE kaabaqabiil <b>Abgaal Caligaafa</b> waxa dhashay Calasey Carraale Janaqow,
+xabiibo xasan xuurshow (shaki inu dhalay xasan ama wiilkiisa)
+<hr>
+C-lahi Mclm Tahlil X. AbdiBuraale Xasan Ibrahim, hoyadiis waa Xalima C-Hi Carab, Hoyadeed waa Faduma Jimcale Dhaashane Hoyaded waa Xawa (xawo duulo) Cabdi dhiblawe Roble.. (saydaxmed mclm: Faduma Abdi dhiblawe Roble Xayow Nur jibril Dhegayare AliYusuf)
+<hr>
+0025261809999 cabdi cali rooble saalax m cabdi cabdalle - hooyadiis ruqiyo xaaji aadan M.G. Gaagaab 09-08-2021
+</pre>
+</td></tr></table>
+</div>
+</body>
+</html>
